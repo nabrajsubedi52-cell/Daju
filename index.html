@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Happy Birthday Daju! 🎉</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== START OVERLAY ===== -->
+  <div id="start-overlay">
+    <div class="start-card">
+      <h1>🎂 A Special Surprise 🎂</h1>
+      <p>Tap the button to open your birthday celebration...</p>
+      <button id="start-btn">🎁 Open My Gift</button>
+    </div>
+  </div>
+
+  <!-- ===== FLOATING BALLOONS / CONFETTI CONTAINERS ===== -->
+  <div id="balloon-container"></div>
+  <div id="confetti-container"></div>
+
+  <!-- ===== MUSIC CONTROL ===== -->
+  <button id="music-toggle" title="Play / Pause Music">🔊</button>
+
+  <main id="site">
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero">
+      <div class="hero-content">
+        <p class="pretitle">✨ Many Many happy returns of the day🎉🎊 ✨</p>
+        <h1 id="brother-name">Happy Birthday, <span>Daju!</span></h1>
+        <p class="subtitle">Wishing you a day as amazing as you are 💙</p>
+        <a href="#cake-section" class="scroll-btn">Let's Celebrate 👇</a>
+      </div>
+    </section>
+
+    <!-- ===== CAKE SECTION ===== -->
+    <section id="cake-section" class="cake-section">
+      <h2 class="section-title">Make a Wish & Blow the Candles!</h2>
+      <p class="section-hint">(Click each flame 🔥 to blow it out)</p>
+
+      <div class="cake-wrap">
+        <div class="cake">
+          <div class="candles">
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+            <div class="candle"><div class="flame"></div></div>
+          </div>
+          <div class="cake-top"></div>
+          <div class="cake-icing"></div>
+          <div class="cake-layer layer1"></div>
+          <div class="cake-layer layer2"></div>
+          <div class="cake-plate"></div>
+        </div>
+      </div>
+      <p id="cake-message" class="cake-message"></p>
+    </section>
+
+    <!-- ===== PHOTO GALLERY ===== -->
+    <section class="gallery-section">
+      <h2 class="section-title">Your Memories Together 📸</h2>
+      <p class="section-hint">A few of your favorite photos</p>
+      <div class="gallery" id="gallery">
+        <div class="photo-card" data-caption="Us being goofy 😄">
+          <img src="photos/photo1.jpeg" alt="Memory 1" onerror="this.parentElement.classList.add('no-photo')">
+          <span class="placeholder-icon">🖼️</span>
+        </div>
+        <div class="photo-card" data-caption="Looking good smile😊">
+          <img src="photos/photo2.jpeg" alt="Memory 2" onerror="this.parentElement.classList.add('no-photo')">
+          <span class="placeholder-icon">🖼️</span>
+        </div>
+        <div class="photo-card" data-caption="Festival vibes 🎇">
+          <img src="photos/photo4.jpeg" alt="Memory 3" onerror="this.parentElement.classList.add('no-photo')">
+          <span class="placeholder-icon">🖼️</span>
+        </div>
+        <div class="photo-card" data-caption="Childhood memories 🧸">
+          <img src="photos/photo5.jpeg" alt="Memory 4" onerror="this.parentElement.classList.add('no-photo')">
+          <span class="placeholder-icon">🖼️</span>
+        </div>
+        <div class="photo-card" data-caption="Proud moment 🫡">
+          <img src="photos/photo3.jpeg" alt="Memory 5" onerror="this.parentElement.classList.add('no-photo')">
+          <span class="placeholder-icon">🖼️</span>
+        </div>
+       
+      </div>
+    </section>
+
+    <!-- ===== LETTER SECTION ===== -->
+    <section class="letter-section">
+      <h2 class="section-title">A Little Note For You 💌</h2>
+      <div class="letter-card">
+        <p id="letter-text"></p>
+        <p class="signature">— Your loving namu vaii 💙</p>
+      </div>
+    </section>
+
+    <!-- ===== WISH WALL ===== -->
+    <section class="wish-section">
+      <h2 class="section-title">Leave a Birthday Wish 🌟</h2>
+      <div class="wish-form">
+        <input type="text" id="wish-input" placeholder="Type your wish for him..." maxlength="120" />
+        <button id="wish-btn">Add Wish 💫</button>
+      </div>
+      <div class="wish-wall" id="wish-wall"></div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <p>Made with love 💙</p>
+      <p class="tiny">Refresh anytime to celebrate again 🎈</p>
+    </footer>
+
+  </main>
+
+  <!-- ===== LIGHTBOX ===== -->
+  <div id="lightbox" class="lightbox">
+    <span id="lightbox-close">&times;</span>
+    <img id="lightbox-img" src="" alt="Memory" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <audio id="bg-music" src="music/birthday-song.mp4" loop preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
