@@ -4,13 +4,18 @@
 ========================================================= */
 
 const CONFIG = {
-  brotherName: "Daju",
-  letter: `Happy Birthday to you daii🎂!
+  brotherName: "Butki",
+  letter: `Happy Birthday to you Sanu🎂!
 
- May your special day be filled with happiness, laughter, and beautiful memories. Wishing you lots of success, good health, and endless joy in the coming year. Stay blessed and keep smiling always! 🎂✨❤️
- May the work of your hands prosper, and may you carry every victory with the humility 🥳🎈
+ You are one of the most beautiful parts of my life, my favourite smile, my sweetest happiness, and my little reason to smile every day. 🥹💕 I may not always find the perfect words to express how special you are to me, but I hope you always know how much you mean to me.
 
-lots of love, daju. Have the best day ever! 🎉🎂`,
+May your every dream come true, your days be filled with endless happiness, and your smile never fade. Keep shining, keep smiling, and keep being the adorable Butki you are. 🦋✨
+
+Thank you for making my world a little more beautiful just by being in it.
+
+Happy Birthday, Mine Butki! ❤️🫶
+
+Lots of love, today and always. 💗♾️`,
   candleCount: 3,
 };
 

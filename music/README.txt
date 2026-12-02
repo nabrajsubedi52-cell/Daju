@@ -1,6 +1,6 @@
-Optional: Add a real birthday song here named:
+Optional: Add a real birthday song here named: music
 
-  birthday-song.mp4
+  for birthday.mp4
 
 If this file is present, it will play automatically (after the user clicks
 "Open My Gift", since browsers block autoplay with sound until a user
