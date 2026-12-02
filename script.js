@@ -9,7 +9,7 @@ const CONFIG = {
 
  You are one of the most beautiful parts of my life, my favourite smile, my sweetest happiness, and my little reason to smile every day. 🥹💕 I may not always find the perfect words to express how special you are to me, but I hope you always know how much you mean to me.
 
-May your every dream come true, your days be filled with endless happiness, and your smile never fade. Keep shining, keep smiling, and keep being the adorable Butki you are. 🦋✨
+May your every dream come true, your days be filled with endless happiness, and your smile never fade. Keep shining, keep smiling. 🦋✨
 
 Thank you for making my world a little more beautiful just by being in it.
 
